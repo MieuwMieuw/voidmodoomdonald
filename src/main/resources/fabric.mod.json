@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "voidmodoomdonald",
+	"version": "${version}",
+	"name": "Void Mod OomDonald",
+	"description": "This is a mod that adds a new dimension, the Void dimension!",
+	"authors": [
+		"OomDonald!"
+	],
+	"contact": {
+		"homepage": "https://kaupenjoe.net",
+		"sources": "https://github.com/Tutorials-By-Kaupenjoe/Fabric-Tutorial-1.21.X"
+	},
+	"license": "MIT",
+	"icon": "assets/voidmodoomdonald/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.willem.voidmodoomdonald.VoidModOomDonald"
+		],
+		"fabric-datagen": [
+			"net.willem.voidmodoomdonald.VoidModOomDonaldDataGenerator"
+		],
+      "client": [
+        "net.willem.voidmodoomdonald.VoidModOomDonaldClient"
+      ]
+	},
+	"mixins": [
+		"voidmodoomdonald.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+  "suggests": {
+    "another-mod": "*"
+  }
+}
